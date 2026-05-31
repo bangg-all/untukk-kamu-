@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Kamu ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+    }
+
+    img {
+      width: 200px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 24px;
+    }
+    p {
+  opacity: 0;
+  animation: fadeText 3s forwards;
+  animation-delay: 1.5s;
+}
+
+@keyframes fadeText {
+  to {
+    opacity: 1;
+  }
+}
+    p {
+      font-size: 16px;
+      max-width: 300px;
+      margin: auto;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <img src="foto.jpeg" alt="foto kamu">
+    <h1>Untuk sayangkuu ❤️</h1>
+    <p>
+      makasih ya udah hadir di hidup aku.  
+      mungkin aku ga selalu sempurna,  
+      tapi aku selalu berusaha buat kamu,
+      maaff ya kita masih lama ldr-an nya😭😭.  
+    </p>
+  </div>
+  <audio id="musik">
+  <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="playMusic()">coba teken deh</button>
+
+<script>
+function playMusic() {
+  document.getElementById("musik").play();
+}
+</script>
+<script>
+function buka() {
+  document.getElementById("start").style.display = "none";
+  document.getElementById("main").style.display = "block";
+  document.getElementById("musik").play();
+}
+</script>
+
+<!-- 🔥 TEMPEL DI SINI -->
+<script>
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.innerHTML = "❤️";
+  heart.style.position = "fixed";
+  heart.style.top = "-10px";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = "20px";
+  heart.style.animation = "fall 3s linear";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 3000);
+}, 500);
+</script>
+
+<style>
+@keyframes fall {
+  to {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+</style>
+
+</body>
+</html>
+</body>
+</html>
